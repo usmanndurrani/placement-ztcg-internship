@@ -1,19 +1,21 @@
 # Placement ZTCG Internship
 
 ## Project Purpose
-Yahan 2-3 lines mein likho ke ye repo Placement.pk Cloud Security
-& DevSecOps internship ke liye hai aur is ka maqsad secret-safe
-DevSecOps work ki foundation banana hai.
+
+This repository is for my Placement.pk Cloud Security and DevSecOps internship. Its purpose is to build a secret-safe foundation for future DevSecOps tasks.
 
 ## Security Practices
-- Yahan likho ke .gitignore secret files ko upload honay se rokta hai.
-- Yahan likho ke Gitleaks repo mein secrets scan karta hai.
-- Yahan likho ke real passwords ya API keys kabhi commit nahi karne.
+
+- The .gitignore file blocks secret files from being uploaded.
+- Gitleaks scans the repository for passwords and API keys.
+- Real secrets must never be committed to GitHub.
 
 ## Running the Secret Scanner
-Yahan scanner ki command likho:
+
+Run this command in the repository folder:
+
 gitleaks detect --source . -v
 
 ## Secrets Policy
-Yahan likho ke secrets environment variables ya secrets manager
-mein rakhne hain, code ya GitHub repo mein nahi.
+
+Secrets should be stored in environment variables or a secrets manager, not in code or in this repository.
