@@ -1,0 +1,16 @@
+services:
+  web:
+    build: .
+    user: "10001:10001"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    privileged: false
+    ports:
+      - "443:443"
+    tmpfs:
+      - /tmp
+      - /var/cache/nginx
+      - /var/run
